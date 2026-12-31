@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Me | Alireza</title>
+<meta name="description" content="My personal website about technology, gaming, programming and my interests.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080b14;
+    color: #f1f5f9;
+    line-height: 1.7;
+}
+
+header {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 1px solid #20283a;
+    background: #0b1020;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #60a5fa;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+.hero {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 70px 10%;
+    background: radial-gradient(
+        ellipse at 80% 30%,
+        #172554 0%,
+        transparent 55%
+    );
+}
+
+.tag {
+    background: #172554;
+    color: #93c5fd;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    width: fit-content;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 8vw, 75px);
+    line-height: 1.15;
+}
+
+.hero h1 span {
+    color: #60a5fa;
+}
+
+.hero p {
+    color: #94a3b8;
+    max-width: 650px;
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+section {
+    padding: 65px 10%;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.about {
+    color: #cbd5e1;
+    max-width: 800px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #111827;
+    padding: 25px;
+    border: 1px solid #263247;
+    border-radius: 15px;
+    transition: 0.25s ease;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #60a5fa;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    color: #60a5fa;
+}
+
+.card p {
+    color: #94a3b8;
+}
+
+.card a {
+    color: #93c5fd;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 12px;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    background: #172033;
+    border: 1px solid #334155;
+    padding: 10px 17px;
+    border-radius: 10px;
+}
+
+.footer {
+    text-align: center;
+    padding: 45px 20px;
+    background: #0b1220;
+    border-top: 1px solid #263247;
+}
+
+.footer h3 {
+    color: #60a5fa;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    color: #94a3b8;
+    margin: 8px;
+}
+
+.copyright {
+    font-size: 13px;
+    margin-top: 22px !important;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    section {
+        padding: 45px 7%;
+    }
+
+    .hero {
+        padding: 60px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ABOUT ME</div>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#interests">Interests</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#social">Socials</a>
+    </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<div class="hero">
+    <div class="tag">👋 Welcome to my website</div>
+
+    <h1>
+        Hey, I'm<br>
+        <span>Alireza.</span>
+    </h1>
+
+    <p>
+        A student, gamer and technology enthusiast.
+        I love computers, programming, gaming,
+        experimenting and discovering new things.
+    </p>
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+    <h2>👤 About Me</h2>
+
+    <p class="about">
+        Hello! I'm Alireza.
+
+        I'm a curious student who loves technology
+        and learning how things work.
+
+        <br><br>
+
+        I'm interested in computers, operating systems,
+        programming, Android applications, game development
+        and artificial intelligence.
+
+        <br><br>
+
+        I enjoy experimenting with different software,
+        troubleshooting technical problems and turning
+        interesting ideas into projects.
+
+        <br><br>
+
+        I don't just want to use technology.
+        I want to understand it and create things with it.
+    </p>
+</section>
+
+<!-- INTERESTS -->
+
+<section id="interests">
+    <h2>❤️ My Interests</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>🎮 Gaming</h3>
+            <p>
+                Minecraft, GTA, Counter-Strike,
+                Roblox, PlayStation and multiplayer games.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💻 Computers</h3>
+            <p>
+                PC hardware, Windows, Linux,
+                operating systems and customization.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>👨‍💻 Programming</h3>
+            <p>
+                HTML, CSS, JavaScript, Android apps
+                and learning game development.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🤖 Artificial Intelligence</h3>
+            <p>
+                Exploring AI tools and discovering
+                how artificial intelligence can help
+                create new things.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🔧 Experimenting</h3>
+            <p>
+                Testing software, fixing problems
+                and trying new technologies.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🎬 Content Creation</h3>
+            <p>
+                Video editing, social media,
+                creative ideas and digital content.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+    <h2>🎓 Education</h2>
+
+    <div class="card">
+        <h3>📚 6th Grade Student</h3>
+
+        <p>
+            Currently studying in 6th Grade while
+            exploring technology, learning new skills
+            and working on creative ideas.
+        </p>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+    <h2>🛠️ Projects & Experiments</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>📱 Android Apps</h3>
+            <p>
+                Exploring Android development
+                and creating useful applications.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🌐 Websites</h3>
+            <p>
+                Creating websites with HTML,
+                CSS and JavaScript.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🎮 Game Development</h3>
+            <p>
+                Exploring how games are made
+                and experimenting with game ideas.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🐧 Operating Systems</h3>
+            <p>
+                Exploring Windows and Linux
+                and learning about PC customization.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>⛏️ Minecraft</h3>
+            <p>
+                Exploring Minecraft servers,
+                gameplay and multiplayer projects.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🧪 New Experiments</h3>
+            <p>
+                Trying different tools and
+                learning through practical experiments.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- STRENGTHS -->
+
+<section>
+    <h2>🧠 My Strengths</h2>
+
+    <div class="skills">
+        <span>Curiosity</span>
+        <span>Creativity</span>
+        <span>Problem Solving</span>
+        <span>Learning</span>
+        <span>Experimenting</span>
+        <span>Technology</span>
+        <span>Persistence</span>
+        <span>Gaming</span>
+    </div>
+</section>
+
+<!-- GOALS -->
+
+<section>
+    <h2>🎯 My Goals</h2>
+
+    <p class="about">
+        I want to improve my programming skills,
+        create my own Android applications,
+        develop games, understand computers better
+        and build projects that other people can use.
+
+        <br><br>
+
+        I'm still learning, and this is only
+        the beginning of my journey!
+    </p>
+</section>
+
+<!-- SOCIAL MEDIA -->
+
+<section id="social">
+    <h2>🌐 Find Me Online</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>▶️ YouTube</h3>
+            <p>@MyceliumIsHere</p>
+
+            <a href="https://www.youtube.com/@MyceliumIsHere"
+               target="_blank"
+               rel="noopener noreferrer">
+                Visit YouTube →
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>📸 Instagram</h3>
+            <p>@mirzaeialireza010</p>
+
+            <a href="https://www.instagram.com/mirzaeialireza010/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Visit Instagram →
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>🎵 TikTok</h3>
+            <p>@alireza.mirzaei91</p>
+
+            <a href="https://www.tiktok.com/@alireza.mirzaei91"
+               target="_blank"
+               rel="noopener noreferrer">
+                Visit TikTok →
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>🎮 Roblox</h3>
+
+            <p>Username: nobrivalsplaier</p>
+
+            <a href="https://www.roblox.com/search/users?keyword=nobrivalsplaier"
+               target="_blank"
+               rel="noopener noreferrer">
+                Find nobrivalsplaier →
+            </a>
+
+            <p style="margin-top:15px;">
+                Username: alireza007_13
+            </p>
+
+            <a href="https://www.roblox.com/search/users?keyword=alireza007_13"
+               target="_blank"
+               rel="noopener noreferrer">
+                Find alireza007_13 →
+            </a>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+    <h3>Thanks for visiting!</h3>
+
+    <p>
+        Exploring technology. Learning every day.
+        Building the future.
+    </p>
+
+    <p class="copyright">
+        © 2026 Alireza | Personal Website
+    </p>
+</footer>
+
+</body>
+</html>
